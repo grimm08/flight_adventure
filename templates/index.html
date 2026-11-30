@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flight Adventure</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- Flying plane in the background -->
+<svg class="plane" viewBox="0 0 64 64" aria-hidden="true">
+    <path d="M62 30 L40 28 L26 6 L20 6 L28 27 L12 26 L6 18 L2 18 L6 31 L2 44 L6 44 L12 36 L28 35 L20 56 L26 56 L40 34 L62 32 Z"/>
+</svg>
+
+
+<!-- ========== VIEW 1: LOGIN ========== -->
+<div id="loginView" class="view">
+    <div class="form-box">
+        <h1 class="logo">Flight Adventure</h1>
+        <p class="tagline">Lennä maailman ympäri niin kauan kuin rahat riittävät.</p>
+
+        <label for="loginUsername">Käyttäjänimi</label>
+        <input type="text" id="loginUsername" placeholder="Käyttäjänimi">
+
+        <label for="loginPassword">Salasana</label>
+        <input type="password" id="loginPassword" placeholder="Salasana">
+
+        <p id="loginError" class="error-text"></p>
+
+        <button class="main-button wide" onclick="login()">Kirjaudu</button>
+
+        <p class="small-text">
+            Ei vielä tunnusta?
+            <a href="#" onclick="showView('registerView')">Luo pelaaja</a>
+        </p>
+    </div>
+</div>
+
+
+<!-- ========== VIEW 2: REGISTER ========== -->
+<div id="registerView" class="view hidden">
+    <div class="form-box">
+        <h1 class="logo">Flight Adventure</h1>
+        <p class="tagline">Luo uusi pelaaja ja aloita 1000 eurolla.</p>
+
+        <label for="registerUsername">Valitse käyttäjänimi</label>
+        <input type="text" id="registerUsername" placeholder="Käyttäjänimi">
+
+        <label for="registerPassword">Valitse salasana</label>
+        <input type="password" id="registerPassword" placeholder="Vähintään 4 merkkiä">
+
+        <p id="registerError" class="error-text"></p>
+
+        <button class="main-button wide" onclick="register()">Luo pelaaja</button>
+
+        <p class="small-text">
+            Onko sinulla jo tunnus?
+            <a href="#" onclick="showView('loginView')">Kirjaudu</a>
+        </p>
+    </div>
+</div>
+
+
+<!-- ========== VIEW 3: GAME ========== -->
+<div id="gameView" class="view hidden">
+    <div class="game-wrapper">
+
+        <!-- Top bar -->
+        <div class="top-bar">
+            <button class="bar-item" onclick="openPlayerInfo()">
+                <span class="bar-label">Pelaaja</span>
+                <span class="bar-value" id="playerName">—</span>
+            </button>
+            <div class="bar-item">
+                <span class="bar-label">Raha</span>
+                <span class="bar-value" id="playerMoney">—</span>
+            </div>
+            <div class="bar-item">
+                <span class="bar-label">Pisteet</span>
+                <span class="bar-value" id="playerScore">—</span>
+            </div>
+            <div class="bar-item">
+                <span class="bar-label">Kohdemaa</span>
+                <span class="bar-value" id="playerTarget">—</span>
+            </div>
+            <div class="bar-item">
+                <span class="bar-label">Välilaskut</span>
+                <span class="bar-value" id="playerStops">—</span>
+            </div>
+        </div>
+
+        <!-- Map -->
+        <div class="game-area">
+            <div id="map"></div>
+            <div id="statusMessage" class="status-message">
+                Paina "Uusi kierros" aloittaaksesi.
+            </div>
+        </div>
+
+        <!-- Flight controls -->
+        <div class="control-bar">
+            <select id="countrySelect" onchange="loadAirports()">
+                <option value="">Valitse maa</option>
+            </select>
+            <select id="airportSelect">
+                <option value="">Valitse lentokenttä</option>
+            </select>
+            <button class="main-button" id="flyButton" onclick="fly()" disabled>Lennä</button>
+            <button class="grey-button" onclick="startRound()">Uusi kierros</button>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="bottom-bar">
+            <button class="bar-item" onclick="openPopup('exitConfirm')">Ulos</button>
+            <button class="bar-item" onclick="openPopup('levelTask')">Tason tehtävä</button>
+            <button class="bar-item" onclick="openScores()">Pisteet</button>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ========== DARK BACKGROUND ========== -->
+<div id="overlay" class="overlay hidden" onclick="closeAllPopups()"></div>
+
+
+<!-- ========== POPUP: PLAYER INFO AND HISTORY ========== -->
+<div id="playerInfo" class="popup hidden">
+    <button class="close-x" onclick="closePopup('playerInfo')">&times;</button>
+    <h2>Pelaajan tiedot</h2>
+
+    <p>Nimi: <span id="infoName">—</span></p>
+    <p>Raha: <span id="infoMoney">—</span> €</p>
+    <p>Pisteet: <span id="infoScore">—</span></p>
+    <p>Sijainti: <span id="infoAirport">—</span></p>
+
+    <h3>Historia</h3>
+    <ul id="historyList" class="history-list">
+        <li>Ei vielä kierroksia</li>
+    </ul>
+
+    <button class="main-button wide" onclick="resetGame()">Reset</button>
+    <p class="small-text">Reset aloittaa pelin alusta. Historia jää talteen.</p>
+</div>
+
+
+<!-- ========== POPUP: EXIT CONFIRM ========== -->
+<div id="exitConfirm" class="popup hidden">
+    <h2>Ulos</h2>
+    <p>Haluatko varmasti lopettaa pelin?</p>
+
+    <div class="button-row">
+        <button class="main-button" onclick="logout()">Kyllä</button>
+        <button class="grey-button" onclick="closePopup('exitConfirm')">Ei</button>
+    </div>
+</div>
+
+
+<!-- ========== POPUP: LEVEL TASK ========== -->
+<div id="levelTask" class="popup hidden">
+    <button class="close-x" onclick="closePopup('levelTask')">&times;</button>
+    <h2>Tason tehtävä</h2>
+    <p id="taskText">Aloita kierros, niin saat tehtävän.</p>
+    <p class="small-text">
+        Jokaisen voitetun kierroksen jälkeen vaaditaan yksi välilasku lisää.
+    </p>
+</div>
+
+
+<!-- ========== POPUP: SCORES ========== -->
+<div id="scoreBoard" class="popup hidden">
+    <button class="close-x" onclick="closePopup('scoreBoard')">&times;</button>
+    <h2>Pisteet</h2>
+
+    <h3>Parhaat pelaajat</h3>
+    <ol id="topList" class="history-list"></ol>
+
+    <h3>Viimeiset kierrokset</h3>
+    <ul id="roundList" class="history-list"></ul>
+</div>
+
+
+<!-- ========== POPUP: GAME NOTICE ========== -->
+<div id="gameNotice" class="popup hidden">
+    <h2 id="noticeTitle">Ilmoitus</h2>
+    <p id="noticeText"></p>
+    <button class="main-button wide" onclick="closePopup('gameNotice')">OK</button>
+</div>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/static/script.js"></script>
+</body>
+</html>

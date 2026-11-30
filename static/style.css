@@ -1,0 +1,361 @@
+/* ============================================================
+   BASIC
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1d2430;
+
+    /* Sky: dark blue at the top, light at the horizon */
+    background: linear-gradient(180deg, #1b3a63 0%, #3d6fa5 45%, #a8c8e8 100%);
+    background-attachment: fixed;
+}
+
+h1 { font-size: 26px; margin: 0 0 6px 0; }
+h2 { font-size: 20px; margin: 0 0 14px 0; }
+h3 { font-size: 15px; margin: 18px 0 6px 0; color: #44506a; }
+
+
+/* This single class hides anything on the page. */
+.hidden {
+    display: none;
+}
+
+
+/* ============================================================
+   THE FLYING PLANE IN THE BACKGROUND
+   ============================================================ */
+
+.plane {
+    position: fixed;
+    top: 14%;
+    left: -120px;
+    width: 70px;
+    height: 70px;
+    fill: #ffffff;
+    opacity: 0.25;
+    pointer-events: none;
+    z-index: 0;
+    animation: fly-across 22s linear infinite;
+}
+
+@keyframes fly-across {
+    from { transform: translate(0, 0) rotate(-4deg); }
+    to   { transform: translate(110vw, -90px) rotate(-4deg); }
+}
+
+
+/* ============================================================
+   LOGIN AND REGISTER
+   ============================================================ */
+
+.form-box {
+    position: relative;
+    z-index: 1;
+    width: 360px;
+    margin: 90px auto;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.30);
+}
+
+.logo {
+    text-align: center;
+    color: #1b3a63;
+    letter-spacing: 0.5px;
+}
+
+.tagline {
+    text-align: center;
+    font-size: 13px;
+    color: #6b7585;
+    margin: 0 0 22px 0;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #44506a;
+    margin-top: 12px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #c9d2dd;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #ffffff;
+    transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2d6cdf;
+}
+
+.small-text {
+    font-size: 13px;
+    color: #6b7585;
+    margin-top: 14px;
+    text-align: center;
+}
+
+.small-text a {
+    color: #2d6cdf;
+    text-decoration: none;
+}
+
+.small-text a:hover {
+    text-decoration: underline;
+}
+
+.error-text {
+    color: #c0392b;
+    font-size: 13px;
+    min-height: 18px;
+    margin: 10px 0 0 0;
+}
+
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+.main-button,
+.grey-button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+}
+
+.main-button {
+    background: #2d6cdf;
+    color: #ffffff;
+}
+
+.main-button:hover {
+    background: #2458b6;
+    box-shadow: 0 4px 10px rgba(45, 108, 223, 0.4);
+}
+
+.grey-button {
+    background: #e4e8ee;
+    color: #2b3445;
+}
+
+.grey-button:hover {
+    background: #d4dae3;
+}
+
+/* A button that cannot be used right now. */
+.main-button:disabled,
+.grey-button:disabled {
+    background: #cfd6df;
+    color: #8b95a5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Pressing any button pushes it down a little. */
+.main-button:active,
+.grey-button:active {
+    transform: translateY(1px);
+}
+
+.wide {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.button-row button {
+    flex: 1;
+}
+
+.close-x {
+    float: right;
+    border: none;
+    background: none;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    color: #96a0b0;
+}
+
+.close-x:hover {
+    color: #2b3445;
+}
+
+
+/* ============================================================
+   GAME VIEW
+   ============================================================ */
+
+.game-wrapper {
+    position: relative;
+    z-index: 1;
+    width: 950px;
+    max-width: 96vw;
+    margin: 24px auto;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.30);
+}
+
+.top-bar,
+.bottom-bar,
+.control-bar {
+    display: flex;
+    gap: 1px;
+    background: #c9d2dd;
+}
+
+.bar-item {
+    flex: 1;
+    padding: 10px 8px;
+    background: #ffffff;
+    border: none;
+    font-size: 14px;
+    font-family: inherit;
+    text-align: center;
+    color: #2b3445;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+button.bar-item {
+    cursor: pointer;
+}
+
+button.bar-item:hover {
+    background: #eef3fa;
+}
+
+.bar-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #8b95a5;
+}
+
+.bar-value {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.game-area {
+    position: relative;
+    background: #ffffff;
+}
+
+#map {
+    width: 100%;
+    height: 440px;
+}
+
+.status-message {
+    position: absolute;
+    left: 50%;
+    bottom: 14px;
+    transform: translateX(-50%);
+    z-index: 500;
+
+    max-width: 80%;
+    padding: 9px 16px;
+    background: rgba(27, 58, 99, 0.92);
+    color: #ffffff;
+    border-radius: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.control-bar {
+    padding: 10px;
+    background: #f4f7fb;
+    gap: 10px;
+    align-items: center;
+}
+
+.control-bar select {
+    flex: 1;
+    margin-top: 0;
+}
+
+.control-bar button {
+    margin-top: 0;
+    white-space: nowrap;
+}
+
+
+/* ============================================================
+   POPUPS AND DARK BACKGROUND
+   ============================================================ */
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 20, 35, 0.55);
+    z-index: 1000;
+}
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 400px;
+    max-width: 92vw;
+    max-height: 82vh;
+    overflow-y: auto;
+
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+
+    z-index: 1010;
+}
+
+.popup p {
+    font-size: 15px;
+    margin: 6px 0;
+}
+
+.history-list {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 13px;
+    color: #44506a;
+    line-height: 1.7;
+}
