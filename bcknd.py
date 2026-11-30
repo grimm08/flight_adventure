@@ -1,32 +1,3 @@
-"""
-bcknd.py - Flight Game backend (REST API), converted from main12.py + tietokanta.py
-
-Run locally:   python bcknd.py            (http://127.0.0.1:5000)
-Production:    point the WSGI server at  bcknd:app   (e.g. PythonAnywhere)
-
-Install:       pip install flask mysql-connector-python geopy
-
-Config (environment variables):
-    DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_NAME
-    SECRET_KEY       secret used to sign login tokens (set your own!)
-    ALLOWED_ORIGIN   frontend origin for CORS, e.g. https://users.metropolia.fi  (default: *)
-
-All endpoints are under /api and return JSON. Everything except register/login/countries/airports
-needs the header   Authorization: Bearer <token>   (the token comes from register/login).
-
-    POST /api/register      {username, password}          -> token + player
-    POST /api/login         {username, password}          -> token + player
-    GET  /api/player                                      -> player + active round
-    GET  /api/countries                                   -> country names that have airports
-    GET  /api/airports?country=Germany                    -> airports of a country (with lat/lon)
-    GET  /api/quote?to=EDDF                               -> distance + price from current airport
-    POST /api/round/start                                 -> new round (or resumes the active one)
-    GET  /api/round                                       -> active round or null
-    POST /api/round/fly     {airport: "EDDF"}             -> fly one leg (a stop, or the final leg)
-    POST /api/round/abandon                               -> give up the round (score 0)
-    GET  /api/scores                                      -> top 5 players + your last 5 rounds
-    POST /api/reset                                       -> start a new game
-"""
 import os
 from decimal import Decimal
 from functools import wraps
@@ -43,7 +14,7 @@ DB_CONFIG = {
     "host": os.environ.get("DB_HOST", "127.0.0.1"),
     "port": int(os.environ.get("DB_PORT", "3306")),
     "user": os.environ.get("DB_USER", "root"),
-    "password": os.environ.get("DB_PASSWORD", ""),
+    "password": os.environ.get("DB_PASSWORD", "ak08mh77"),
     "database": os.environ.get("DB_NAME", "flight_game"),
 }
 SECRET_KEY = os.environ.get("SECRET_KEY", "change-me-dev-secret")
