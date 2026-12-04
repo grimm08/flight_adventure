@@ -1,10 +1,4 @@
-// api.js - talks to the Flask backend (app.py).
-// app.js still calls the same functions as before and gets the same shapes,
-// so app.js needs only the small changes listed in the chat.
-
-// Where the Python server runs. Change this to your PythonAnywhere address,
-// for example 'https://yourname.pythonanywhere.com'.
-// Use '' if the page is served by Flask itself (python app.py).
+'use strict';
 var API_URL = '';
 
 var current = null;   // last known player, used for the start point of a flight

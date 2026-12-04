@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,31 +11,30 @@
   <script src="{{ url_for('static', filename='app.js') }}" defer></script>
   <script src="{{ url_for('static', filename='airplane.js') }}" defer></script>
 </head>
+
 <body>
+    <header>
+        <button id="homeBtn" class="hidden">Home</button>
+        <a id="logo" href="/">Flight Adventure</a>
+        <div id="menu"></div>
+    </header>
 
-  <header>
-    <button id="homeBtn" class="hidden">Home</button>
-    <a id="logo" href="/">Flight Adventure</a>
-    <div id="menu"></div>
-  </header>
-
-  <main>
-    <!-- home page -->
-    <section id="home">
-      <div class="plane">&#9992;</div>
-      <h1>Fly around the world</h1>
-      <p>Reach a random target country before your money runs out.</p>
-      <div>
+    <main>
+      <!-- home page -->
+      <section id="home">
+        <div class="plane">&#9992;</div>
+        <h1>Fly around the world</h1>
+        <p>Reach a random target country before your money runs out.</p>
+          
         <button id="playBtn" class="big">Play</button>
         <button id="howBtn" class="big">How it works</button>
-        <button id="helpBtn" class="big">Help?</button>
-      </div>
-      <button id="demoBtn" class="link">Watch a demo flight</button>
+        <button id="helpBtn" class="big">Help?</button><br>
+        <button id="demoBtn" class="link">Watch a demo flight</button>
 
-      <!-- animated airplane (lower part of home) -->
-      <div id="flyWrap">
-        <img id="flyPlane" src="{{ url_for('static', filename='img/airpl.png') }}" alt="Airplane">
-      </div>
+    <!-- animated airplane (lower part of home) -->
+    <div id="flyWrap">
+      <img id="flyPlane" src="{{ url_for('static', filename='img/airpl.png') }}" alt="Airplane">
+    </div>
     </section>
 
     <!-- game page -->
@@ -54,7 +53,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Flight Game. Made by Inocent, Akil , Filmon and Joonas.</p>
+      <p>&copy; 2026 Flight Game. Made by Inocent, Akil , Filmon and Joonas.</p>
   </footer>
 
   <!-- pop-up window -->

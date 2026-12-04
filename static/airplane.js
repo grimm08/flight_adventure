@@ -1,6 +1,5 @@
 'use strict';
-/* Airplane animation (from test2): the plane flies in from the left
-   and stops at a quarter of the free space. */
+// airplane animation
 (function () {
   const wrap = document.getElementById('flyWrap');
   const home = document.getElementById('home');

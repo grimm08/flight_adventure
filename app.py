@@ -1,7 +1,4 @@
 """
-The web server. This file turns Python into something the browser
-can talk to. Every function with @app.route is one address.
-
 Run it with:   python app.py
 Then open:     http://127.0.0.1:5000
 """
@@ -20,16 +17,14 @@ import game
 app = Flask(__name__)
 app.secret_key = config.SECRET_KEY
 
-# Frontend on another address (metropolia / Live Server) must be allowed to
-# call this server and send the login cookie.
+
 CORS(app, supports_credentials=True, origins=[
     "https://users.metropolia.fi",
     "http://127.0.0.1:5000", "http://localhost:5000",
     "http://127.0.0.1:5500", "http://localhost:5500",
 ])
 
-# On PythonAnywhere (https, different site than the frontend) the cookie
-# must be SameSite=None + Secure. Locally the defaults work.
+
 if os.environ.get("PYTHONANYWHERE_DOMAIN"):
     app.config["SESSION_COOKIE_SAMESITE"] = "None"
     app.config["SESSION_COOKIE_SECURE"] = True
@@ -57,7 +52,6 @@ def player_state(player_id):
     player = database.get_player(player_id)
     airport = database.get_airport(player["current_airport"])
 
-    # Old rows may point at an airport code this database does not have.
     if airport is None and START_AIRPORT is not None:
         database.set_airport(player_id, START_AIRPORT)
         player = database.get_player(player_id)
@@ -325,7 +319,7 @@ def fly():
             "player": player_state(player_id)
         })
 
-    # A normal stop in some other country
+
     session["stops_done"] = session["stops_done"] + 1
     done = session["stops_done"]
     needed = session["stops_needed"]

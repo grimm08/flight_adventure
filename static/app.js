@@ -1,4 +1,4 @@
-// app.js - what the page does. Data comes only from api.js.
+'use strict';
 
 const map = L.map('map', { minZoom: 3 }).setView([35, 10], 3);   // country names show from zoom 3
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
