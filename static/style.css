@@ -2,7 +2,7 @@
 
 body {
   margin: 0;
-  padding-top: 70px;
+  padding-top: 50px;
   min-height: 100vh;          /* page is exactly one screen high... */
   display: flex;              /* ...header + main + footer share it */
   flex-direction: column;
@@ -32,7 +32,7 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  height: 70px;
+  height: 50px;
   background: white;
   border-bottom: 4px solid #1d3a8a;
   text-align: center;
@@ -40,14 +40,14 @@ header {
 }
 #logo {
   font-family: "Sora", Arial, sans-serif;
-  font-size: 26px;
+  font-size: 22px;
   font-weight: bold;
-  line-height: 62px;
+  line-height: 42px;
   color: #1d3a8a;
   text-decoration: none;
 }
-#homeBtn { position: absolute; left: 15px; top: 12px; }
-#menu { position: absolute; right: 15px; top: 12px; }
+#homeBtn { position: absolute; left: 15px; top: 5px; }
+#menu { position: absolute; right: 15px; top: 5px; }
 
 /* buttons */
 button {
@@ -72,7 +72,6 @@ header button:hover { background: #dbe4ff; }
   text-align: center;
   color: white;
   background-image: url(img/bg.jpg);
-  /*background: linear-gradient(#14213d, #1d3a8a, #4a74d9, #0e6148);*/
 }
 #home h1 { font-size: 48px; margin: 10px 0; }
 #home p { font-size: 22px; }
@@ -87,12 +86,12 @@ header button:hover { background: #dbe4ff; }
   from { transform: translate(-150px, 40px); }
   to   { transform: translate(100vw, -20px); }
 }
-.big { margin: 10px; padding: 14px 32px; font-size: 20px; background: white; color: #14213d; }
+.big { margin: 10px; padding: 14px 32px; font-size: 20px; background: white; color: #14213d; border-radius: 10px; }
 .big:hover { background: #dbe4ff; }
-#playBtn { background: #c2410c; color: white; }
+#playBtn { background: #c2410c; color: white;border-radius: 10px; }
 #playBtn:hover { background: #9a3412; }
-.link { background: none; text-decoration: underline; }
-.link:hover { background: none; }
+.link { background: rgba(92, 145, 177, 0.7); text-decoration: underline; border-radius: 10px; }
+.link:hover { background: #5C91B1; }
 
 /* game page */
 #game { position: relative; flex: 1; min-height: 300px; }
@@ -162,3 +161,26 @@ footer p { margin: 0; }
   #home h1 { font-size: 34px; }
   .panel { max-width: 85%; }
 }
+
+/* airplane animation (from test2) - lower part of home */
+#flyWrap {
+  position: absolute;
+  left: 0;
+  bottom: 150px;              /* leaves room for the shadow below the plane */
+  width: min(450px, 70vw);
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+  animation: colorshift 5s linear infinite;
+  filter: drop-shadow(10px 150px 5px rgba(0, 0, 0, 0.5));
+}
+#flyWrap img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+
+@keyframes colorshift {
+  from { filter: drop-shadow(10px 150px 5px rgba(0, 0, 0, 0.5)) hue-rotate(0deg); }
+  to   { filter: drop-shadow(10px 150px 5px rgba(0, 0, 0, 0.5)) hue-rotate(360deg); }
+}
+
+/* keep the home texts and buttons above the plane */
+#home > :not(.plane):not(#flyWrap) { position: relative; z-index: 1; }

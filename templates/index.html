@@ -9,6 +9,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
   <script src="{{ url_for('static', filename='api.js') }}" defer></script>
   <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='airplane.js') }}" defer></script>
 </head>
 <body>
 
@@ -30,6 +31,11 @@
         <button id="helpBtn" class="big">Help?</button>
       </div>
       <button id="demoBtn" class="link">Watch a demo flight</button>
+
+      <!-- animated airplane (lower part of home) -->
+      <div id="flyWrap">
+        <img id="flyPlane" src="{{ url_for('static', filename='img/airpl.png') }}" alt="Airplane">
+      </div>
     </section>
 
     <!-- game page -->
