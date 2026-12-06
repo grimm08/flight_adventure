@@ -72,6 +72,7 @@ The browser never talks to the database. `static/api.js` is the only browser fil
 
 ## Team
 
-- **Inocent and Joonas:** frontend (HTML, CSS, JavaScript)
-- **Akil:** backend
-- **Filmon:** database (tietokanta)
+- **Inocent** Frontend (html, css, js)
+- **Joonas:** Testing
+- **Akil:** code patching / editing
+- **Filmon:** backend (tietokanta/database)
