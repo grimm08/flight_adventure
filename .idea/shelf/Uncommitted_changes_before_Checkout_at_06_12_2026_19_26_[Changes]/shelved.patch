@@ -1,0 +1,263 @@
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<project version=\"4\">\r\n  <component name=\"ChangeListManager\">\r\n    <list default=\"true\" id=\"b2159aee-0d85-4079-a256-ecaad1225065\" name=\"Changes\" comment=\"css update, making the map in english.\">\r\n      <change beforePath=\"$PROJECT_DIR$/.idea/workspace.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/workspace.xml\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/app.py\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/app.py\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/requirements.txt\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/requirements.txt\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/static/airplane.js\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/static/airplane.js\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/static/api.js\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/static/api.js\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/static/app.js\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/static/app.js\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/templates/index.html\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/templates/index.html\" afterDir=\"false\" />\r\n    </list>\r\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\r\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\r\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\r\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\r\n  </component>\r\n  <component name=\"FileTemplateManagerImpl\">\r\n    <option name=\"RECENT_TEMPLATES\">\r\n      <list>\r\n        <option value=\"JavaScript File\" />\r\n      </list>\r\n    </option>\r\n  </component>\r\n  <component name=\"Git.Settings\">\r\n    <option name=\"INCOMING_COMMITS_CHECK_STRATEGY\" value=\"FETCH\" />\r\n    <option name=\"RECENT_BRANCH_BY_REPOSITORY\">\r\n      <map>\r\n        <entry key=\"$PROJECT_DIR$\" value=\"main\" />\r\n      </map>\r\n    </option>\r\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\r\n  </component>\r\n  <component name=\"GitHubPullRequestSearchHistory\">{\r\n  &quot;lastFilter&quot;: {\r\n    &quot;state&quot;: &quot;OPEN&quot;,\r\n    &quot;assignee&quot;: &quot;grimm08&quot;\r\n  }\r\n}</component>\r\n  <component name=\"GithubPullRequestsUISettings\">{\r\n  &quot;selectedUrlAndAccountId&quot;: {\r\n    &quot;url&quot;: &quot;https://github.com/grimm08/flight_adventure.git&quot;,\r\n    &quot;accountId&quot;: &quot;2c100ac4-96c5-4eeb-b4ae-854a0150715b&quot;\r\n  }\r\n}</component>\r\n  <component name=\"NextEditCompletionFeaturesState\">\r\n    <decayedCancelled>\r\n      <entry key=\"MS100\" value=\"1.0\" />\r\n      <entry key=\"MS500\" value=\"1.0\" />\r\n      <entry key=\"S2\" value=\"1.0000003837047606\" />\r\n      <entry key=\"S5\" value=\"1.0027139314572315\" />\r\n      <entry key=\"S10\" value=\"1.0520954072566044\" />\r\n      <entry key=\"S30\" value=\"1.3734792509898923\" />\r\n      <entry key=\"S60\" value=\"1.611129487907344\" />\r\n      <entry key=\"M2\" value=\"1.7817477180421242\" />\r\n      <entry key=\"M5\" value=\"1.9080691036260042\" />\r\n      <entry key=\"M10\" value=\"2.1030306867511763\" />\r\n      <entry key=\"M15\" value=\"2.6923358492824083\" />\r\n      <entry key=\"M30\" value=\"6.998888218274439\" />\r\n      <entry key=\"H1\" value=\"19.639310102594205\" />\r\n      <entry key=\"H2\" value=\"37.83488084501076\" />\r\n      <entry key=\"H4\" value=\"53.93709274446787\" />\r\n      <entry key=\"D1\" value=\"73.2837598415111\" />\r\n      <entry key=\"W1\" value=\"77.30652834600228\" />\r\n    </decayedCancelled>\r\n    <decayedSelected>\r\n      <entry key=\"MS100\" value=\"0.0\" />\r\n      <entry key=\"MS500\" value=\"0.0\" />\r\n      <entry key=\"S2\" value=\"0.0\" />\r\n      <entry key=\"S5\" value=\"7.754875440831716E-223\" />\r\n      <entry key=\"S10\" value=\"8.974644671390685E-112\" />\r\n      <entry key=\"S30\" value=\"1.2156325249330287E-37\" />\r\n      <entry key=\"S60\" value=\"4.699578356668346E-19\" />\r\n      <entry key=\"M2\" value=\"9.57119183943308E-10\" />\r\n      <entry key=\"M5\" value=\"3.820180425133113E-4\" />\r\n      <entry key=\"M10\" value=\"0.03060922825614623\" />\r\n      <entry key=\"M15\" value=\"0.14226937134254358\" />\r\n      <entry key=\"M30\" value=\"0.80706166910861\" />\r\n      <entry key=\"H1\" value=\"2.3130986860042424\" />\r\n      <entry key=\"H2\" value=\"4.197441140711191\" />\r\n      <entry key=\"H4\" value=\"5.759900912751409\" />\r\n      <entry key=\"D1\" value=\"7.567541869701305\" />\r\n      <entry key=\"W1\" value=\"7.936582317372258\" />\r\n    </decayedSelected>\r\n    <decayedShown>\r\n      <entry key=\"MS100\" value=\"5.483379153205358E-13\" />\r\n      <entry key=\"MS500\" value=\"0.003530284088871429\" />\r\n      <entry key=\"S2\" value=\"0.24375474707090194\" />\r\n      <entry key=\"S5\" value=\"0.571255691070263\" />\r\n      <entry key=\"S10\" value=\"0.8058944468475391\" />\r\n      <entry key=\"S30\" value=\"1.2831047942827274\" />\r\n      <entry key=\"S60\" value=\"1.5647074549335447\" />\r\n      <entry key=\"M2\" value=\"1.7582022846921368\" />\r\n      <entry key=\"M5\" value=\"1.8989286855118594\" />\r\n      <entry key=\"M10\" value=\"2.1281048783817114\" />\r\n      <entry key=\"M15\" value=\"2.8291851269176935\" />\r\n      <entry key=\"M30\" value=\"7.7990887068896235\" />\r\n      <entry key=\"H1\" value=\"21.945336919878812\" />\r\n      <entry key=\"H2\" value=\"42.02683527179274\" />\r\n      <entry key=\"H4\" value=\"59.69349937624394\" />\r\n      <entry key=\"D1\" value=\"80.85058053581139\" />\r\n      <entry key=\"W1\" value=\"85.24300367117873\" />\r\n    </decayedShown>\r\n  </component>\r\n  <component name=\"ProjectColorInfo\">{\r\n  &quot;associatedIndex&quot;: 0,\r\n  &quot;fromUser&quot;: false\r\n}</component>\r\n  <component name=\"ProjectId\" id=\"3MozRA1sMvZBMM2CVmOB7Ehsh5p\" />\r\n  <component name=\"ProjectViewState\">\r\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\r\n    <option name=\"showLibraryContents\" value=\"true\" />\r\n  </component>\r\n  <component name=\"PropertiesComponent\"><![CDATA[{\r\n  \"keyToString\": {\r\n    \"ASKED_SHARE_PROJECT_CONFIGURATION_FILES\": \"true\",\r\n    \"Flask server.Flask (app.py).executor\": \"Run\",\r\n    \"JavaScript Debug.index.html (1).executor\": \"Run\",\r\n    \"JavaScript Debug.index.html.executor\": \"Run\",\r\n    \"ModuleVcsDetector.initialDetectionPerformed\": \"true\",\r\n    \"Node.js.api.js.executor\": \"Run\",\r\n    \"Node.js.app.js.executor\": \"Run\",\r\n    \"Python.app.executor\": \"Run\",\r\n    \"Python.bcknd.executor\": \"Run\",\r\n    \"Python.flight_adventure.executor\": \"Run\",\r\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\r\n    \"RunOnceActivity.git.unshallow\": \"true\",\r\n    \"RunOnceActivity.typescript.service.memoryLimit.init\": \"true\",\r\n    \"git-widget-placeholder\": \"Akil\",\r\n    \"git.auto.fetch.suggestion.counter\": \"1\",\r\n    \"ignore.virus.scanning.warn.message\": \"true\",\r\n    \"javascript.preferred.runtime.type.id\": \"node\",\r\n    \"nodejs_interpreter_path\": \"C:/Users/akil_/AppData/Roaming/JetBrains/PyCharm2026.3/node/versions/26.14.0/node\",\r\n    \"nodejs_package_manager_path\": \"npm\",\r\n    \"python.packages.toolwindow.project.migrated.to.right.top.v2\": \"true\",\r\n    \"settings.editor.selected.configurable\": \"settings.javascript.runtime\"\r\n  }\r\n}]]></component>\r\n  <component name=\"RunManager\">\r\n    <configuration name=\"index.html (1)\" type=\"JavascriptDebugType\" temporary=\"true\" nameIsGenerated=\"true\" uri=\"http://localhost:63342/flight_adventure/index.html\" useBuiltInWebServerPort=\"true\">\r\n      <method v=\"2\" />\r\n    </configuration>\r\n    <configuration name=\"index.html\" type=\"JavascriptDebugType\" temporary=\"true\" nameIsGenerated=\"true\" uri=\"http://localhost:63342/flight_adventure/templates/index.html\" useBuiltInWebServerPort=\"true\">\r\n      <method v=\"2\" />\r\n    </configuration>\r\n    <configuration name=\"app.js\" type=\"NodeJSConfigurationType\" nameIsGenerated=\"true\" path-to-js-file=\"app.js\" working-dir=\"$PROJECT_DIR$/static\">\r\n      <method v=\"2\" />\r\n    </configuration>\r\n    <configuration name=\"app\" type=\"PythonConfigurationType\" factoryName=\"Python\" nameIsGenerated=\"true\">\r\n      <module name=\"flight_adventure\" />\r\n      <option name=\"ENV_FILES\" value=\"\" />\r\n      <option name=\"INTERPRETER_OPTIONS\" value=\"\" />\r\n      <option name=\"PARENT_ENVS\" value=\"true\" />\r\n      <envs>\r\n        <env name=\"PYTHONUNBUFFERED\" value=\"1\" />\r\n      </envs>\r\n      <option name=\"SDK_HOME\" value=\"\" />\r\n      <option name=\"WORKING_DIRECTORY\" value=\"$PROJECT_DIR$\" />\r\n      <option name=\"IS_MODULE_SDK\" value=\"true\" />\r\n      <option name=\"ADD_CONTENT_ROOTS\" value=\"true\" />\r\n      <option name=\"ADD_SOURCE_ROOTS\" value=\"true\" />\r\n      <EXTENSION ID=\"PythonCoverageRunConfigurationExtension\" runner=\"coverage.py\" />\r\n      <option name=\"RUN_TOOL\" value=\"\" />\r\n      <option name=\"RUN_AS_SCRIPT\" value=\"false\" />\r\n      <option name=\"SCRIPT_NAME\" value=\"$PROJECT_DIR$/app.py\" />\r\n      <option name=\"PARAMETERS\" value=\"\" />\r\n      <option name=\"SHOW_COMMAND_LINE\" value=\"false\" />\r\n      <option name=\"EMULATE_TERMINAL\" value=\"false\" />\r\n      <option name=\"MODULE_MODE\" value=\"false\" />\r\n      <option name=\"REDIRECT_INPUT\" value=\"false\" />\r\n      <option name=\"INPUT_FILE\" value=\"\" />\r\n      <method v=\"2\" />\r\n    </configuration>\r\n    <configuration name=\"flight_adventure\" type=\"PythonConfigurationType\" factoryName=\"Python\">\r\n      <module name=\"flight_adventure\" />\r\n      <option name=\"ENV_FILES\" value=\"\" />\r\n      <option name=\"INTERPRETER_OPTIONS\" value=\"\" />\r\n      <option name=\"PARENT_ENVS\" value=\"true\" />\r\n      <envs>\r\n        <env name=\"PYTHONUNBUFFERED\" value=\"1\" />\r\n      </envs>\r\n      <option name=\"SDK_HOME\" value=\"\" />\r\n      <option name=\"WORKING_DIRECTORY\" value=\"\" />\r\n      <option name=\"IS_MODULE_SDK\" value=\"true\" />\r\n      <option name=\"ADD_CONTENT_ROOTS\" value=\"true\" />\r\n      <option name=\"ADD_SOURCE_ROOTS\" value=\"true\" />\r\n      <EXTENSION ID=\"PythonCoverageRunConfigurationExtension\" runner=\"coverage.py\" />\r\n      <option name=\"RUN_TOOL\" value=\"\" />\r\n      <option name=\"RUN_AS_SCRIPT\" value=\"false\" />\r\n      <option name=\"SCRIPT_NAME\" value=\"$PROJECT_DIR$/app.py\" />\r\n      <option name=\"PARAMETERS\" value=\"\" />\r\n      <option name=\"SHOW_COMMAND_LINE\" value=\"false\" />\r\n      <option name=\"EMULATE_TERMINAL\" value=\"false\" />\r\n      <option name=\"MODULE_MODE\" value=\"false\" />\r\n      <option name=\"REDIRECT_INPUT\" value=\"false\" />\r\n      <option name=\"INPUT_FILE\" value=\"\" />\r\n      <method v=\"2\" />\r\n    </configuration>\r\n    <recent_temporary>\r\n      <list>\r\n        <item itemvalue=\"JavaScript Debug.index.html (1)\" />\r\n        <item itemvalue=\"JavaScript Debug.index.html\" />\r\n        <item itemvalue=\"JavaScript Debug.index.html (1)\" />\r\n        <item itemvalue=\"JavaScript Debug.index.html\" />\r\n        <item itemvalue=\"JavaScript Debug.index.html (1)\" />\r\n      </list>\r\n    </recent_temporary>\r\n  </component>\r\n  <component name=\"SharedIndexes\">\r\n    <attachedChunks>\r\n      <set>\r\n        <option value=\"bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351\" />\r\n        <option value=\"bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351\" />\r\n      </set>\r\n    </attachedChunks>\r\n  </component>\r\n  <component name=\"TaskManager\">\r\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\r\n      <changelist id=\"b2159aee-0d85-4079-a256-ecaad1225065\" name=\"Changes\" comment=\"\" />\r\n      <created>1796031697702</created>\r\n      <option name=\"number\" value=\"Default\" />\r\n      <option name=\"presentableId\" value=\"Default\" />\r\n      <updated>1796031697702</updated>\r\n      <workItem from=\"1796031698830\" duration=\"3787000\" />\r\n      <workItem from=\"1796037647363\" duration=\"2374000\" />\r\n      <workItem from=\"1796123081091\" duration=\"840000\" />\r\n      <workItem from=\"1796126151986\" duration=\"8530000\" />\r\n      <workItem from=\"1796340196575\" duration=\"179000\" />\r\n      <workItem from=\"1796340559875\" duration=\"276000\" />\r\n      <workItem from=\"1796381807481\" duration=\"506000\" />\r\n      <workItem from=\"1796382340058\" duration=\"113000\" />\r\n      <workItem from=\"1796383746885\" duration=\"155000\" />\r\n      <workItem from=\"1796384644560\" duration=\"200000\" />\r\n      <workItem from=\"1796413988531\" duration=\"9324000\" />\r\n    </task>\r\n    <task id=\"LOCAL-00001\" summary=\"up\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1796036387822</created>\r\n      <option name=\"number\" value=\"00001\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00001\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1796036387823</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00002\" summary=\"fixing height, add background and connecting frontend with backend\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1796340819762</created>\r\n      <option name=\"number\" value=\"00002\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00002\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1796340819762</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00003\" summary=\"css update, making the map in english.\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1796382154951</created>\r\n      <option name=\"number\" value=\"00003\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00003\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1796382154951</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00004\" summary=\"css update, making the map in english.\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1796383780659</created>\r\n      <option name=\"number\" value=\"00004\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00004\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1796383780659</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00005\" summary=\"css update, making the map in english.\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1796384822888</created>\r\n      <option name=\"number\" value=\"00005\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00005\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1796384822888</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00006\" summary=\"css update, making the map in english.\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1796384833889</created>\r\n      <option name=\"number\" value=\"00006\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00006\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1796384833889</updated>\r\n    </task>\r\n    <option name=\"localTasksCounter\" value=\"7\" />\r\n    <servers />\r\n  </component>\r\n  <component name=\"TypeScriptGeneratedFilesManager\">\r\n    <option name=\"version\" value=\"3\" />\r\n  </component>\r\n  <component name=\"Vcs.Log.Tabs.Properties\">\r\n    <option name=\"TAB_STATES\">\r\n      <map>\r\n        <entry key=\"MAIN\">\r\n          <value>\r\n            <State />\r\n          </value>\r\n        </entry>\r\n      </map>\r\n    </option>\r\n  </component>\r\n  <component name=\"VcsManagerConfiguration\">\r\n    <MESSAGE value=\"up\" />\r\n    <MESSAGE value=\"fixing height, add background and connecting frontend with backend\" />\r\n    <MESSAGE value=\"Merge remote-tracking branch 'origin/Akil' into Akil&#10;&#10;# Conflicts:&#10;#&#9;app.py&#10;#&#9;config.py&#10;#&#9;database.py&#10;#&#9;game.py&#10;#&#9;img/bg.jpg&#10;#&#9;requirements.txt&#10;#&#9;static/api.js&#10;#&#9;static/app.js&#10;#&#9;static/img/bg.jpg&#10;#&#9;static/style.css&#10;#&#9;templates/index.html\" />\r\n    <MESSAGE value=\"css update, making the map in english.\" />\r\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"css update, making the map in english.\" />\r\n  </component>\r\n  <component name=\"com.intellij.coverage.CoverageDataManagerImpl\">\r\n    <SUITE FILE_PATH=\"coverage/flight_adventure$app.coverage\" NAME=\"app Coverage Results\" MODIFIED=\"1796416335404\" SOURCE_PROVIDER=\"com.intellij.coverage.DefaultCoverageFileProvider\" RUNNER=\"coverage.py\" COVERAGE_BY_TEST_ENABLED=\"false\" COVERAGE_TRACING_ENABLED=\"false\" WORKING_DIRECTORY=\"$PROJECT_DIR$\" />\r\n    <SUITE FILE_PATH=\"coverage/flight_adventure$Flask__app_py_.coverage\" NAME=\"Flask (app.py) Coverage Results\" MODIFIED=\"1796424746821\" SOURCE_PROVIDER=\"com.intellij.coverage.DefaultCoverageFileProvider\" RUNNER=\"coverage.py\" COVERAGE_BY_TEST_ENABLED=\"false\" COVERAGE_TRACING_ENABLED=\"false\" WORKING_DIRECTORY=\"\" />\r\n    <SUITE FILE_PATH=\"coverage/flight_adventure$bcknd.coverage\" NAME=\"bcknd Coverage Results\" MODIFIED=\"1796033753707\" SOURCE_PROVIDER=\"com.intellij.coverage.DefaultCoverageFileProvider\" RUNNER=\"coverage.py\" COVERAGE_BY_TEST_ENABLED=\"false\" COVERAGE_TRACING_ENABLED=\"false\" WORKING_DIRECTORY=\"$PROJECT_DIR$\" />\r\n  </component>\r\n</project>
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision 3b5edba57543755103755412fd0a8d038c84a6de)
++++ b/.idea/workspace.xml	(date 1796577975029)
+@@ -1,14 +1,8 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+ <project version="4">
+   <component name="ChangeListManager">
+-    <list default="true" id="b2159aee-0d85-4079-a256-ecaad1225065" name="Changes" comment="css update, making the map in english.">
++    <list default="true" id="b2159aee-0d85-4079-a256-ecaad1225065" name="Changes" comment="updates.">
+       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/static/airplane.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/airplane.js" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/static/api.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/api.js" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/static/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/app.js" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+@@ -45,61 +39,61 @@
+ }</component>
+   <component name="NextEditCompletionFeaturesState">
+     <decayedCancelled>
+-      <entry key="MS100" value="1.0" />
+-      <entry key="MS500" value="1.0" />
+-      <entry key="S2" value="1.0000003837047606" />
+-      <entry key="S5" value="1.0027139314572315" />
+-      <entry key="S10" value="1.0520954072566044" />
+-      <entry key="S30" value="1.3734792509898923" />
+-      <entry key="S60" value="1.611129487907344" />
+-      <entry key="M2" value="1.7817477180421242" />
+-      <entry key="M5" value="1.9080691036260042" />
+-      <entry key="M10" value="2.1030306867511763" />
+-      <entry key="M15" value="2.6923358492824083" />
+-      <entry key="M30" value="6.998888218274439" />
+-      <entry key="H1" value="19.639310102594205" />
+-      <entry key="H2" value="37.83488084501076" />
+-      <entry key="H4" value="53.93709274446787" />
+-      <entry key="D1" value="73.2837598415111" />
+-      <entry key="W1" value="77.30652834600228" />
++      <entry key="MS100" value="1.0000002434282602" />
++      <entry key="MS500" value="1.04756354315123" />
++      <entry key="S2" value="1.4670017949030707" />
++      <entry key="S5" value="1.7374412380683326" />
++      <entry key="S10" value="1.8587439886650343" />
++      <entry key="S30" value="1.9505053594386843" />
++      <entry key="S60" value="1.9749392510290078" />
++      <entry key="M2" value="1.988483540326031" />
++      <entry key="M5" value="2.0939786565960015" />
++      <entry key="M10" value="2.4766004075271164" />
++      <entry key="M15" value="3.0026266208020176" />
++      <entry key="M30" value="6.273797814586384" />
++      <entry key="H1" value="17.347925463882238" />
++      <entry key="H2" value="35.447012692976855" />
++      <entry key="H4" value="52.71313789639274" />
++      <entry key="D1" value="74.53483261024648" />
++      <entry key="W1" value="79.19316845162989" />
+     </decayedCancelled>
+     <decayedSelected>
+       <entry key="MS100" value="0.0" />
+       <entry key="MS500" value="0.0" />
+       <entry key="S2" value="0.0" />
+-      <entry key="S5" value="7.754875440831716E-223" />
+-      <entry key="S10" value="8.974644671390685E-112" />
+-      <entry key="S30" value="1.2156325249330287E-37" />
+-      <entry key="S60" value="4.699578356668346E-19" />
+-      <entry key="M2" value="9.57119183943308E-10" />
+-      <entry key="M5" value="3.820180425133113E-4" />
+-      <entry key="M10" value="0.03060922825614623" />
+-      <entry key="M15" value="0.14226937134254358" />
+-      <entry key="M30" value="0.80706166910861" />
+-      <entry key="H1" value="2.3130986860042424" />
+-      <entry key="H2" value="4.197441140711191" />
+-      <entry key="H4" value="5.759900912751409" />
+-      <entry key="D1" value="7.567541869701305" />
+-      <entry key="W1" value="7.936582317372258" />
++      <entry key="S5" value="6.354448479703999E-300" />
++      <entry key="S10" value="2.569027664397115E-150" />
++      <entry key="S30" value="1.7260477952778137E-50" />
++      <entry key="S60" value="1.7708596730642377E-25" />
++      <entry key="M2" value="5.875281066547509E-13" />
++      <entry key="M5" value="1.982937041428679E-5" />
++      <entry key="M10" value="0.006973726408890906" />
++      <entry key="M15" value="0.05307048981754606" />
++      <entry key="M30" value="0.49292127483559645" />
++      <entry key="H1" value="1.807713422735166" />
++      <entry key="H2" value="3.710669933844504" />
++      <entry key="H4" value="5.415628531126879" />
++      <entry key="D1" value="7.490206798307911" />
++      <entry key="W1" value="7.924944617831398" />
+     </decayedSelected>
+     <decayedShown>
+-      <entry key="MS100" value="5.483379153205358E-13" />
+-      <entry key="MS500" value="0.003530284088871429" />
+-      <entry key="S2" value="0.24375474707090194" />
+-      <entry key="S5" value="0.571255691070263" />
+-      <entry key="S10" value="0.8058944468475391" />
+-      <entry key="S30" value="1.2831047942827274" />
+-      <entry key="S60" value="1.5647074549335447" />
+-      <entry key="M2" value="1.7582022846921368" />
+-      <entry key="M5" value="1.8989286855118594" />
+-      <entry key="M10" value="2.1281048783817114" />
+-      <entry key="M15" value="2.8291851269176935" />
+-      <entry key="M30" value="7.7990887068896235" />
+-      <entry key="H1" value="21.945336919878812" />
+-      <entry key="H2" value="42.02683527179274" />
+-      <entry key="H4" value="59.69349937624394" />
+-      <entry key="D1" value="80.85058053581139" />
+-      <entry key="W1" value="85.24300367117873" />
++      <entry key="MS100" value="0.9460578738521938" />
++      <entry key="MS500" value="1.0358796381782556" />
++      <entry key="S2" value="1.4626173427858613" />
++      <entry key="S5" value="1.7353112149864172" />
++      <entry key="S10" value="1.857594594907984" />
++      <entry key="S30" value="1.9501009492710202" />
++      <entry key="S60" value="1.9747341953598587" />
++      <entry key="M2" value="1.9883658459802525" />
++      <entry key="M5" value="2.093462734465156" />
++      <entry key="M10" value="2.482292316829393" />
++      <entry key="M15" value="3.053661412857594" />
++      <entry key="M30" value="6.762521624156867" />
++      <entry key="H1" value="19.15010867435959" />
++      <entry key="H2" value="39.15283046654479" />
++      <entry key="H4" value="58.1254801352184" />
++      <entry key="D1" value="82.02432545866554" />
++      <entry key="W1" value="87.11800621352266" />
+     </decayedShown>
+   </component>
+   <component name="ProjectColorInfo">{
+@@ -111,32 +105,32 @@
+     <option name="hideEmptyMiddlePackages" value="true" />
+     <option name="showLibraryContents" value="true" />
+   </component>
+-  <component name="PropertiesComponent"><![CDATA[{
+-  "keyToString": {
+-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+-    "Flask server.Flask (app.py).executor": "Run",
+-    "JavaScript Debug.index.html (1).executor": "Run",
+-    "JavaScript Debug.index.html.executor": "Run",
+-    "ModuleVcsDetector.initialDetectionPerformed": "true",
+-    "Node.js.api.js.executor": "Run",
+-    "Node.js.app.js.executor": "Run",
+-    "Python.app.executor": "Run",
+-    "Python.bcknd.executor": "Run",
+-    "Python.flight_adventure.executor": "Run",
+-    "RunOnceActivity.ShowReadmeOnStart": "true",
+-    "RunOnceActivity.git.unshallow": "true",
+-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+-    "git-widget-placeholder": "Akil",
+-    "git.auto.fetch.suggestion.counter": "1",
+-    "ignore.virus.scanning.warn.message": "true",
+-    "javascript.preferred.runtime.type.id": "node",
+-    "nodejs_interpreter_path": "C:/Users/akil_/AppData/Roaming/JetBrains/PyCharm2026.3/node/versions/26.14.0/node",
+-    "nodejs_package_manager_path": "npm",
+-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+-    "settings.editor.selected.configurable": "settings.javascript.runtime"
++  <component name="PropertiesComponent">{
++  &quot;keyToString&quot;: {
++    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
++    &quot;Flask server.Flask (app.py).executor&quot;: &quot;Run&quot;,
++    &quot;JavaScript Debug.index.html (1).executor&quot;: &quot;Run&quot;,
++    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
++    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
++    &quot;Node.js.api.js.executor&quot;: &quot;Run&quot;,
++    &quot;Node.js.app.js.executor&quot;: &quot;Run&quot;,
++    &quot;Python.app.executor&quot;: &quot;Run&quot;,
++    &quot;Python.bcknd.executor&quot;: &quot;Run&quot;,
++    &quot;Python.flight_adventure.executor&quot;: &quot;Run&quot;,
++    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
++    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
++    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
++    &quot;git-widget-placeholder&quot;: &quot;Akil&quot;,
++    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;1&quot;,
++    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
++    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
++    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/akil_/AppData/Roaming/JetBrains/PyCharm2026.3/node/versions/26.14.0/node&quot;,
++    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
++    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
++    &quot;settings.editor.selected.configurable&quot;: &quot;settings.javascript.runtime&quot;
+   }
+-}]]></component>
+-  <component name="RunManager">
++}</component>
++  <component name="RunManager" selected="JavaScript Debug.index.html">
+     <configuration name="index.html (1)" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/flight_adventure/index.html" useBuiltInWebServerPort="true">
+       <method v="2" />
+     </configuration>
+@@ -155,8 +149,9 @@
+         <env name="PYTHONUNBUFFERED" value="1" />
+       </envs>
+       <option name="SDK_HOME" value="" />
++      <option name="SDK_NAME" value="~\Documents\projects\flight_adventure\.venv" />
+       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+-      <option name="IS_MODULE_SDK" value="true" />
++      <option name="IS_MODULE_SDK" value="false" />
+       <option name="ADD_CONTENT_ROOTS" value="true" />
+       <option name="ADD_SOURCE_ROOTS" value="true" />
+       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+@@ -181,12 +176,12 @@
+       </envs>
+       <option name="SDK_HOME" value="" />
+       <option name="WORKING_DIRECTORY" value="" />
+-      <option name="IS_MODULE_SDK" value="true" />
++      <option name="IS_MODULE_SDK" value="false" />
+       <option name="ADD_CONTENT_ROOTS" value="true" />
+       <option name="ADD_SOURCE_ROOTS" value="true" />
+       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+       <option name="RUN_TOOL" value="" />
+-      <option name="RUN_AS_SCRIPT" value="false" />
++      <option name="RUN_AS_SCRIPT" value="" />
+       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app.py" />
+       <option name="PARAMETERS" value="" />
+       <option name="SHOW_COMMAND_LINE" value="false" />
+@@ -231,7 +226,9 @@
+       <workItem from="1796382340058" duration="113000" />
+       <workItem from="1796383746885" duration="155000" />
+       <workItem from="1796384644560" duration="200000" />
+-      <workItem from="1796413988531" duration="9324000" />
++      <workItem from="1796413988531" duration="9536000" />
++      <workItem from="1796501657399" duration="986000" />
++      <workItem from="1796503691855" duration="699000" />
+     </task>
+     <task id="LOCAL-00001" summary="up">
+       <option name="closed" value="true" />
+@@ -281,7 +278,15 @@
+       <option name="project" value="LOCAL" />
+       <updated>1796384833889</updated>
+     </task>
+-    <option name="localTasksCounter" value="7" />
++    <task id="LOCAL-00007" summary="updates.">
++      <option name="closed" value="true" />
++      <created>1796425276178</created>
++      <option name="number" value="00007" />
++      <option name="presentableId" value="LOCAL-00007" />
++      <option name="project" value="LOCAL" />
++      <updated>1796425276178</updated>
++    </task>
++    <option name="localTasksCounter" value="8" />
+     <servers />
+   </component>
+   <component name="TypeScriptGeneratedFilesManager">
+@@ -303,11 +308,12 @@
+     <MESSAGE value="fixing height, add background and connecting frontend with backend" />
+     <MESSAGE value="Merge remote-tracking branch 'origin/Akil' into Akil&#10;&#10;# Conflicts:&#10;#&#9;app.py&#10;#&#9;config.py&#10;#&#9;database.py&#10;#&#9;game.py&#10;#&#9;img/bg.jpg&#10;#&#9;requirements.txt&#10;#&#9;static/api.js&#10;#&#9;static/app.js&#10;#&#9;static/img/bg.jpg&#10;#&#9;static/style.css&#10;#&#9;templates/index.html" />
+     <MESSAGE value="css update, making the map in english." />
+-    <option name="LAST_COMMIT_MESSAGE" value="css update, making the map in english." />
++    <MESSAGE value="updates." />
++    <option name="LAST_COMMIT_MESSAGE" value="updates." />
+   </component>
+   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+-    <SUITE FILE_PATH="coverage/flight_adventure$app.coverage" NAME="app Coverage Results" MODIFIED="1796416335404" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+-    <SUITE FILE_PATH="coverage/flight_adventure$Flask__app_py_.coverage" NAME="Flask (app.py) Coverage Results" MODIFIED="1796424746821" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
++    <SUITE FILE_PATH="coverage/flight_adventure$Flask__app_py_.coverage" NAME="Flask (app.py) Coverage Results" MODIFIED="1796425083777" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
++    <SUITE FILE_PATH="coverage/flight_adventure$app.coverage" NAME="app Coverage Results" MODIFIED="1796503771014" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+     <SUITE FILE_PATH="coverage/flight_adventure$bcknd.coverage" NAME="bcknd Coverage Results" MODIFIED="1796033753707" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+   </component>
+ </project>
+\ No newline at end of file
